@@ -55,12 +55,12 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * Konsole öffnen
 * cp ./Entfernt-Vereint/start_jits.sh ./
 * chmod +x start_jitsi.sh
-* sudo nano /etc/xdg/autostart/jitsiStart.desktop  
-> [Desktop Entry]
-> Type=Application
-> Name=JitsiStart
-> Comment=Start for Jitsi
-> Exec=/home/dingfabrik/start_jitsi.sh
+* nachfolgende Zeilen eingeben nach start: sudo nano /etc/xdg/autostart/jitsiStart.desktop  
+> [Desktop Entry]<br>
+> Type=Application<br>
+> Name=JitsiStart<br>
+> Comment=Start for Jitsi<br>
+> Exec=/home/dingfabrik/start_jitsi.sh<br>
 > Terminal=FALSE
 ### Keyring deaktivieren
 * Konsole öffnen
