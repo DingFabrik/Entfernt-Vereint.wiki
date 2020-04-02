@@ -4,8 +4,8 @@ Welcome to the Entfernt-Vereint wiki!
 Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelöscht!!
 * Download von Xubuntu 32 bit hier unter [http://ftp.uni-kl.de/pub/linux/ubuntu-dvd/xubuntu/releases/18.04/release/xubuntu-18.04.4-desktop-i386.iso](http://ftp.uni-kl.de/pub/linux/ubuntu-dvd/xubuntu/releases/18.04/release/xubuntu-18.04.4-desktop-i386.iso)
 * Schreiben der ISO auf USB-Stick
-** Unter Linux: Doppelklick auf die ISO und dann per Medienwiederherstellung auf Stick brennen
-** Unter Windows oder Linux: Brennen mit https://www.balena.io/etcher
+- Unter Linux: Doppelklick auf die ISO und dann per Medienwiederherstellung auf Stick brennen
+- Unter Windows oder Linux: Brennen mit https://www.balena.io/etcher
 * Booten vom USB-Stick (bei den meisten Laptops nach dem einschalten F12 drücken), Sprache Deutsch wählen und Start der Installation (komplette Festplatte verwenden, alle vorhandenen Daten werden gelöscht). Den Anweisungen auf dem Bildschirm folgen.
 * Während der Installation den Download von Aktualisierungen erlauben
 * Nutzer & Rechnername und Passwort eingeben
