@@ -65,6 +65,6 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 ### Keyring deaktivieren
 * Konsole öffnen
 * rm .local/share/keyring/*
-* Chromium starten
+* Chromium starten und wieder schliessen
 * Man wird nach einem Passwort für keyring gefragt, diese Abfrage mit Enter bestätigen (ohne Eingabe eines Passworts) 
 * Chromium schliessen
