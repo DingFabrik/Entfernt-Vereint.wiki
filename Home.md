@@ -28,8 +28,8 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * Standardbrowser → Als Standard-Browser festlegen
 * Darstellung → "Titelleiste und Ränder des Systems verwenden" → Deaktivieren
 * Datenschutz & Sicherheit → Website-Einstellungen
-* Kamera → Nicht nachfragen
-* Mikrofon → Nicht nachfragen
+* Kamera → Vor dem Zugriff nachfragen
+* Mikrofon → Vor dem Zugriff nachfragen
 ### Installation und erste Konfiguration der App
 * Konsole Öffnen (STRG + T)
 * git clone https://github.com/dingfabrik/Entfernt-Vereint.git
