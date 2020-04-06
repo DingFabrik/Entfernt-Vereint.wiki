@@ -64,6 +64,7 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 > Terminal=FALSE
 ### Automatisches Herunterfahren
 * Start->Energieverwaltung->Bei Betätigen der Ein-/Austaste: Herunterfahren
+* Beim Schließen ... in beiden Auswahlfenstern "Bildschirm ausschalten"
 ### Keyring deaktivieren
 * Konsole öffnen
 * rm .local/share/keyrings/*
