@@ -62,6 +62,8 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 > Comment=Start for Jitsi<br>
 > Exec=/home/dingfabrik/start_jitsi.sh<br>
 > Terminal=FALSE
+### Automatisches Herunterfahren
+* Start->Energieverwaltung->Bei Betätigen der Ein-/Austaste: Herunterfahren
 ### Keyring deaktivieren
 * Konsole öffnen
 * rm .local/share/keyrings/*
