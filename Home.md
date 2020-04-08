@@ -18,7 +18,7 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * Option Autologin "Automatisch anmelden" auswählen
 * Abwarten bis die Installation abgeschlossen ist, 
 ### Reboot
-* Konsole Öffnen (STRG + T)
+* Konsole Öffnen (STRG + ALT + t)
 * sudo apt-get update
 * sudo apt-get upgrade -y
 * sudo apt-get install git
@@ -32,7 +32,7 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * Kamera → Vor dem Zugriff nachfragen
 * Mikrofon → Vor dem Zugriff nachfragen
 ### Installation und erste Konfiguration der App
-* Konsole Öffnen (STRG + T)
+* Konsole Öffnen (STRG + ALT +t)
 * git clone https://github.com/dingfabrik/Entfernt-Vereint.git
 * cd Entfernt-Vereint/
 * python3 menu.py (dann das Programm wieder schließen)
