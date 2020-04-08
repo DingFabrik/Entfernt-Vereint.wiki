@@ -12,6 +12,7 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * Sprache Deutsch wählen 
 * Start der Installation (komplette Festplatte verwenden, alle vorhandenen Daten werden gelöscht). 
 * Den Anweisungen auf dem Bildschirm folgen.
+* WLAN auswählen
 * Während der Installation den Download von Aktualisierungen erlauben
 * Nutzer & Rechnername und Passwort eingeben
 * Option Autologin "Automatisch anmelden" auswählen
