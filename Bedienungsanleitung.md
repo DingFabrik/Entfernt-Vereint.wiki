@@ -18,4 +18,8 @@ Sie haben lediglich mindestens eine Einstellung zu machen:
 * diesen grünen Schriftzug müssen nun Sie an Ihren Video-Gesprächspartner übermitteln. Achten Sie dabei unbedingt auf die korrekte Buchstabierung bzw Schreibweise. Bei Schreibfehlern kann keine Verbindung zwischen den Gesprächspartnern entstehen.
 Optional können Sie über das Feld Server aus einer Liste von Jitsi-Servern auswählen. Wenn es vermehrt Verbindungsabbrüche gibt oder die Bild- und Tonqualität schlecht ist, wählen Sie einen anderen Server. 
 * Sie müssen dann auch die neue URL an Ihren Gesprächspartner übermitteln.
-* Zum Aufbau der Videoverbindung wählen Sie nun "Starte Jitsi" aus.
+* Zum Aufbau der Videoverbindung wählen Sie nun "Starte Jitsi" aus. Der erste Start nach dem Einschalten dauert etwas länger.
+## Eventualitäten
+* Manchmal öffnet sich nach dem Start der Videokonferenz eine Meldung mit dem Text "Installieren Sie die Erweiterung für die Integration von Google Calendar und Office 365". Wenn es in dieser Meldung ein Kästchen mit dem Text "nicht mehr nachfragen" existiert, dann dieses Kästchen auswählen. In jedem Fall können Sie die Meldung einfach mit Klick auf das x rechts oben in der Meldung schließen. 
+* Wenn Sie einen Server das erstemal nutzen, werden Sie um die Freigabe von Kamera und Mikrofon gebeten. Das müssen Sie bestätigen
+* Manchmal funktioniert die Kamera nicht sofort, dann einmal F5 drücken.
