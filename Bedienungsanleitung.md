@@ -18,3 +18,4 @@ Sie haben lediglich 1 Einstellungen zu machen
 * diesen grünen Schriftzug müssen nun Sie an Ihren Video-Gesprächspartner übermitteln. Achten Sie dabei unbedingt auf die korrekte Buchstabierung bzw Schreibweise. Bei Schreibfehlern kann keine Verbindung zwischen den Gesprächspartnern entstehen.
 Optional können Sie über das Feld Server aus einer Liste von Jitsi-Servern auswählen. Wenn es vermehrt Verbindungsabbrüche gibt oder die Bild- und Tonqualität schlecht ist, wählen Sie einen anderen Server. 
 * Sie müssen dann auch die neue URL an Ihren Gesprächspartner übermitteln.
+* Zum Aufbau der Videoverbindung wählen Sie nun "Starte Jitsi" aus.
