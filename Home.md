@@ -54,7 +54,7 @@ Achtung: Der Laptop wird komplett neu aufgesetzt, vorhandene Daten werden gelös
 * (optional) Knownhosts
 ### Autostart
 * Konsole öffnen
-* cp ./Entfernt-Vereint/start_jits.sh .
+* cp ./Entfernt-Vereint/start_jitsi.sh .
 * chmod +x start_jitsi.sh
 * nachfolgende Zeilen eingeben nach start: sudo nano /etc/xdg/autostart/jitsiStart.desktop  
 > [Desktop Entry]<br>
